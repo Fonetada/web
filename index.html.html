@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Pa Mery</title>
+  <meta name="description" content="Una carta web de amistad, hecha con cariño." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg: #0f0d14;
+      --pink: #ff7aa2;
+      --rose: #ff3b7c;
+      --violet: #8b5cf6;
+      --text: #f8f6fb;
+      --muted: #c9c3d6;
+      --card: #181424;
+      --glass: rgba(255,255,255,.08);
+    }
+    *{box-sizing:border-box}
+    html,body{margin:0;height:100%;}
+    body{
+      font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial;
+      color: var(--text);
+      background: radial-gradient(1200px 800px at 80% -20%, #2b1e4a 0%, transparent 60%), linear-gradient(120deg, #1a132a 0%, #120f1c 60%, #0f0d14 100%);
+      overflow-x:hidden;
+    }
+    .container{max-width:980px;margin:0 auto;padding:24px}
+    .bg-hearts{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:-1}
+    .heart{position:absolute;opacity:.8;filter:drop-shadow(0 8px 16px rgba(255,59,124,.25));}
+    .heart span{display:block;width:22px;height:22px;background:linear-gradient(135deg,var(--rose),var(--pink));transform:rotate(45deg);border-radius:6px 6px 0 6px}
+    .heart span:before,.heart span:after{content:"";position:absolute;width:22px;height:22px;background:inherit;border-radius:50%}
+    .heart span:before{left:-11px;top:0}
+    .heart span:after{left:0;top:-11px}
+    @keyframes floatUp{0%{transform:translateY(0) scale(.9)}100%{transform:translateY(-110vh) scale(1.1);opacity:0}}
+    header{padding:64px 0 24px}
+    .badge{display:inline-flex;gap:8px;align-items:center;background:var(--glass);border:1px solid rgba(255,255,255,.1);padding:8px 12px;border-radius:999px;font-size:12px;color:var(--muted)}
+    .title{font-family: 'Playfair Display', Georgia, serif;font-weight:700;font-size:clamp(36px,7vw,64px);line-height:1.05;margin:18px 0;background:linear-gradient(180deg,#fff 0%, #f7c8de 60%, #bda3ff 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+    .subtitle{color:var(--muted);font-size:clamp(16px,2.2vw,20px)}
+    .card{background: linear-gradient(180deg, rgba(255,255,255,.06), rgba(255,255,255,.03));border:1px solid rgba(255,255,255,.12);border-radius:24px;padding:24px;backdrop-filter: blur(8px);box-shadow: 0 20px 60px rgba(0,0,0,.35)}
+    .grid{display:grid;gap:20px}
+    @media(min-width:900px){.grid{grid-template-columns: 1.2fr .8fr}}
+    .love-letter{font-size:18px;line-height:1.75}
+    .love-letter p{margin:0 0 14px}
+    .quote{font-family: 'Playfair Display', Georgia, serif; font-size:22px; color:#ffe3ef}
+    .pill{display:inline-flex;gap:8px;align-items:center;padding:10px 14px;border-radius:999px;border:1px solid rgba(255,255,255,.15);background:rgba(255,255,255,.05)}
+    .tag{font-size:12px;color:#ffd7e8;opacity:.9}
+    .timeline{position:relative;padding-left:24px}
+    .timeline:before{content:"";position:absolute;left:6px;top:0;bottom:0;width:2px;background:linear-gradient(var(--rose),transparent)}
+    .moment{margin:0 0 16px}
+    .moment .when{font-size:12px;color:#ffd1e3;letter-spacing:.4px;text-transform:uppercase}
+    .moment .what{font-weight:600}
+    footer{color:var(--muted);text-align:center;margin:40px 0}
+    .tiny{font-size:12px;opacity:.8}
+    .snoopy, .kitty{width:48px;height:48px;object-fit:contain;vertical-align:middle;margin:0 6px}
+  </style>
+</head>
+<body>
+  <div class="bg-hearts" id="bgHearts"></div>
+  <div class="container">
+    <header>
+      <div class="badge">💌 Cartita pa ute</div>
+      <h1 class="title">Para <span contenteditable="true">Mery</span></h1>
+      <p class="subtitle">Otro regalito normal solo q esta vez es web asi q Waooo que lindo 😒.</p>
+    </header>
+
+    <section class="grid">
+      <article class="card love-letter">
+        <p>Quisiera desearte un lindo dia, ya que comenzaras tu etapa universitaria así que espero que pases las materias, chacha vaga esta, y que logres tus sueños que tanto anhelas en el mundo de la moda. Así que no se me ponga vaga coñ buena sucia. <img src="https://pngimg.com/uploads/snoopy/snoopy_PNG38.png" class="snoopy" alt="Snoopy"></p>
+        <p>Quiero que sepas que eres una persona importante, y que todo lo mejor tiene que pasarte a ti. Demuestrale al mundo ese talento que tienes, el talento que la borrachita oculta yeeeyyy 🙌 ya ya hasta aqui lo dejo. Espero que llegues lejos Mery ❤️ <img src="https://pngimg.com/uploads/hello_kitty/hello_kitty_PNG29.png" class="kitty" alt="Hello Kitty"></p>
+        <p class="quote">“Nunca te rindas, lo mejor siempre tarda un poco mas.”</p>
+        <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:10px">
+          <span class="pill">🍸 <span class="tag">Borrachita</span></span>
+          <span class="pill">🥺 <span class="tag">Sensible</span></span>
+          <span class="pill">🍔 <span class="tag">Hambrienta</span></span>
+          <span class="pill">🧠 <span class="tag">Inteligente</span></span>
+          <span class="pill">💐 <span class="tag">Persona Bonita</span></span>
+          <span class="pill">🥹 <span class="tag">Corashonshito sensible</span></span>
+        </div>
+
+<div class="card" style="margin-top:20px; background:rgba(255,255,255,.05); padding:16px;">
+  <h3>Una cancion bonita pa empezar el dia 🎵❤️</h3>
+  <p class="tiny">Dale play concho</p>
+  <audio controls style="width:100%;">
+    <source src="https://www.dropbox.com/scl/fi/khab07e2drcl70njgwed3/Vicente-Garc-a-Dulcito-e-Coco-Video-Oficial-mp3cut.net.mp3?rlkey=irkw9xggx2vh8z749y31h1r3x&st=haekmsu7&raw=1" type="audio/mpeg">
+    Tu navegador no soporta audio HTML5.
+  </audio>
+</div>
+
+
+      </article>
+
+      <aside class="card">
+        <h3 style="margin:6px 0 10px">Y lo que no se me olvidara 😤</h3>
+        <div class="timeline">
+          <div class="moment">
+            <div class="when">27 Jul 2025</div>
+            <div class="what">Cuando entre por primera vez al Discord y me dijiste que me saliera 😞ay ay ay que doloooooor aaaay</div>
+<img src="https://pngimg.com/uploads/snoopy/small/snoopy_PNG8.png" class="kitty" alt="Hello Kitty"></p>
+ 
+          </div>
+        </div>
+      </aside>
+    </section>
+
+    <footer>
+      <p class="tiny">De David pa la borrachita</p>
+    </footer>
+  </div>
+
+  <script>
+    const bg = document.getElementById('bgHearts');
+    function spawnHeart(initial=false){
+      const h = document.createElement('div');
+      h.className = 'heart';
+      const s = document.createElement('span');
+      h.appendChild(s);
+      const size = Math.random()*16 + 10;
+      const left = Math.random()*100;
+      const dur = Math.random()*8 + 12;
+      const delay = initial ? Math.random()*-20 : 0;
+      h.style.left = left + 'vw';
+      h.style.bottom = '-40px';
+      h.style.animation = `floatUp ${dur}s linear ${delay}s forwards`;
+      h.style.transform = `translateY(0) scale(${(size/22).toFixed(2)})`;
+      bg.appendChild(h);
+      setTimeout(()=>h.remove(), (dur+1)*1000);
+    }
+    for (let i=0;i<24;i++) spawnHeart(true);
+    setInterval(()=>spawnHeart(), 900);
+  </script>
+</body>
+</html>
